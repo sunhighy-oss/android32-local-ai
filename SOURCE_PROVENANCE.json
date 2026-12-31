@@ -1,0 +1,1173 @@
+{
+  "version": "0.1.0",
+  "source": "author-authorized phone-assistant plus vivo Y51A compatibility layer",
+  "source_snapshot": "2026-12-31",
+  "private_device_reports_included": false,
+  "model_weights_included": false,
+  "original_recordings_included": false,
+  "files": [
+    {
+      "source": "android/app/build.gradle",
+      "destination": "android/app/build.gradle",
+      "source_sha256": "607dcb7fafb275b56d2ce1090dd6032aaf782a9ac52d3d9f279f6ebf84577352",
+      "initial_export_sha256": "607dcb7fafb275b56d2ce1090dd6032aaf782a9ac52d3d9f279f6ebf84577352"
+    },
+    {
+      "source": "android/app/src/main/AndroidManifest.xml",
+      "destination": "android/app/src/main/AndroidManifest.xml",
+      "source_sha256": "8583924baafe374bcf128a8be95c8ae40776682e47d3af77ee524665437a59d8",
+      "initial_export_sha256": "8583924baafe374bcf128a8be95c8ae40776682e47d3af77ee524665437a59d8"
+    },
+    {
+      "source": "android/app/src/main/assets/audio/record-start.wav",
+      "destination": "android/app/src/main/assets/audio/record-start.wav",
+      "source_sha256": "76f9a236f2579a14d0cc99a5862457983d92de0bc950c266abcf616c37429e1c",
+      "initial_export_sha256": "76f9a236f2579a14d0cc99a5862457983d92de0bc950c266abcf616c37429e1c"
+    },
+    {
+      "source": "android/app/src/main/assets/audio/record-stop.wav",
+      "destination": "android/app/src/main/assets/audio/record-stop.wav",
+      "source_sha256": "d608f8de5a294de39d23d009dabc873279b959a0c2b2d193bbcc3881664fb4fe",
+      "initial_export_sha256": "d608f8de5a294de39d23d009dabc873279b959a0c2b2d193bbcc3881664fb4fe"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ApiClient.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ApiClient.java",
+      "source_sha256": "7fa469cd16a9a96e78ea60848b7d850847703d3fd04adcffe271c23e573f153b",
+      "initial_export_sha256": "7fa469cd16a9a96e78ea60848b7d850847703d3fd04adcffe271c23e573f153b"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/BackupIO.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/BackupIO.java",
+      "source_sha256": "f1fc9fa1a9eb526fc3bed8dc918eafdf9934a3fdd65328cbe968bf262fa1b851",
+      "initial_export_sha256": "f1fc9fa1a9eb526fc3bed8dc918eafdf9934a3fdd65328cbe968bf262fa1b851"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/CameraPreview.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/CameraPreview.java",
+      "source_sha256": "e6004e3dec878b5759ca2c1b8d56b3a3a24b64e714c6cf3daac01be82f447b12",
+      "initial_export_sha256": "e6004e3dec878b5759ca2c1b8d56b3a3a24b64e714c6cf3daac01be82f447b12"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/CropGeometry.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/CropGeometry.java",
+      "source_sha256": "806f2469407d41580b47f7c650d18ef551a9bec1f6b58f77e3a800d361503f1d",
+      "initial_export_sha256": "806f2469407d41580b47f7c650d18ef551a9bec1f6b58f77e3a800d361503f1d"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ImageInput.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ImageInput.java",
+      "source_sha256": "b1ec3770e24ddee6f74a644675e45e39871aa6bb77ac746037a82f7195e941fd",
+      "initial_export_sha256": "b1ec3770e24ddee6f74a644675e45e39871aa6bb77ac746037a82f7195e941fd"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/LocalTextDrafts.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/LocalTextDrafts.java",
+      "source_sha256": "20c6c221b31e733edc5a3d194b030a034767b8631ceec25181c917994c8fe826",
+      "initial_export_sha256": "20c6c221b31e733edc5a3d194b030a034767b8631ceec25181c917994c8fe826"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/MainActivity.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/MainActivity.java",
+      "source_sha256": "a4eee2c30670798710b697afbb4f8721dee43f89ca0fd8d593d49dc54e9d3371",
+      "initial_export_sha256": "0c06382b8f9d7b6d3777a7802217bb668fb3b9dc6b36f2155fd3a8004bc90f65"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/NativeSpeechActivity.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/NativeSpeechActivity.java",
+      "source_sha256": "2038eea268604c78572962187b811acc2955205691f215cd8331852cd2d94b72",
+      "initial_export_sha256": "2038eea268604c78572962187b811acc2955205691f215cd8331852cd2d94b72"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/NativeSpeechErrors.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/NativeSpeechErrors.java",
+      "source_sha256": "c50d1a24f060281d28ccd202d06759432814a1dccfb0e95953400f9d45532b0f",
+      "initial_export_sha256": "c50d1a24f060281d28ccd202d06759432814a1dccfb0e95953400f9d45532b0f"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PcmCaptureActivity.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PcmCaptureActivity.java",
+      "source_sha256": "e62421c3c874cd55e3fd455a4143f891007a8a92a282a82615d195d575952d8b",
+      "initial_export_sha256": "e62421c3c874cd55e3fd455a4143f891007a8a92a282a82615d195d575952d8b"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PcmEndpoint.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PcmEndpoint.java",
+      "source_sha256": "06736a503bd99b2226e788b0a145640157002f241cbf6cca0d0b86de007db57d",
+      "initial_export_sha256": "06736a503bd99b2226e788b0a145640157002f241cbf6cca0d0b86de007db57d"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PcmStreamSender.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PcmStreamSender.java",
+      "source_sha256": "50d88b500dce7136636f86058f1387b822bab47d6d8e7ccf81f522e31dca204d",
+      "initial_export_sha256": "50d88b500dce7136636f86058f1387b822bab47d6d8e7ccf81f522e31dca204d"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PcmWave.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PcmWave.java",
+      "source_sha256": "7655615adc44116720ecc2b64a36aea56a7b2a2e40020f16650124f85264afbc",
+      "initial_export_sha256": "7655615adc44116720ecc2b64a36aea56a7b2a2e40020f16650124f85264afbc"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PhotoCropView.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PhotoCropView.java",
+      "source_sha256": "29315b2991a68b8986c5ae0a7c34165c034c46bfa576e2cec983cf4d3c85f506",
+      "initial_export_sha256": "29315b2991a68b8986c5ae0a7c34165c034c46bfa576e2cec983cf4d3c85f506"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PhotoEditorActivity.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PhotoEditorActivity.java",
+      "source_sha256": "30fe49a7f904da9b91aa08f76d716e0b3560ba5d083c31a730e5625efa347d8e",
+      "initial_export_sha256": "30fe49a7f904da9b91aa08f76d716e0b3560ba5d083c31a730e5625efa347d8e"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/PlainTextExport.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/PlainTextExport.java",
+      "source_sha256": "c2e36200ecd10db24f60a20f038e7f67f7828c3321ed53bc81bf6e5528700a3d",
+      "initial_export_sha256": "c2e36200ecd10db24f60a20f038e7f67f7828c3321ed53bc81bf6e5528700a3d"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderActivity.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderActivity.java",
+      "source_sha256": "55546b4c2ba7652a5ff0b162265f8f15b20c77c818c692d41ce8602e34118c8d",
+      "initial_export_sha256": "55546b4c2ba7652a5ff0b162265f8f15b20c77c818c692d41ce8602e34118c8d"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderBookTitle.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderBookTitle.java",
+      "source_sha256": "b6d4ba3557a922518e8101242e81b0191cb4bd0a6b75bb23c4ef765430f22833",
+      "initial_export_sha256": "b6d4ba3557a922518e8101242e81b0191cb4bd0a6b75bb23c4ef765430f22833"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderReadRequests.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderReadRequests.java",
+      "source_sha256": "e72e2010ec4cfae424c91a480d59dc60b5bd7cf89169dc3ec85a8b33b48c3f29",
+      "initial_export_sha256": "e72e2010ec4cfae424c91a480d59dc60b5bd7cf89169dc3ec85a8b33b48c3f29"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderSegments.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderSegments.java",
+      "source_sha256": "7619dc41a6bed9ef47cdafa55be927a26b0d46212252a283519417626bb03eb7",
+      "initial_export_sha256": "7619dc41a6bed9ef47cdafa55be927a26b0d46212252a283519417626bb03eb7"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderSleepTimer.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderSleepTimer.java",
+      "source_sha256": "f688f1db7514c7c12d5cef49c440376f64c3f72acb3c4b2c1a7c65de6621c1ff",
+      "initial_export_sha256": "f688f1db7514c7c12d5cef49c440376f64c3f72acb3c4b2c1a7c65de6621c1ff"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderTextDocument.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderTextDocument.java",
+      "source_sha256": "a105473461adc00debbbae80732badcbbf3527f85ec0733dd8db2a4a7d3b384f",
+      "initial_export_sha256": "a105473461adc00debbbae80732badcbbf3527f85ec0733dd8db2a4a7d3b384f"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderTextTransfer.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/ReaderTextTransfer.java",
+      "source_sha256": "7389a8d60aa0e6c1bdc82657c58ffa789b805748e95c2b71145b46c4166ea446",
+      "initial_export_sha256": "7389a8d60aa0e6c1bdc82657c58ffa789b805748e95c2b71145b46c4166ea446"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/TaskPresentation.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/TaskPresentation.java",
+      "source_sha256": "e4d054813d37b70bc51d6ab62f2e387b7c23d75244768cf034e36dc57471540c",
+      "initial_export_sha256": "e4d054813d37b70bc51d6ab62f2e387b7c23d75244768cf034e36dc57471540c"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/TermuxResultReceiver.java",
+      "destination": "android/app/src/main/java/local/phone/assistant/TermuxResultReceiver.java",
+      "source_sha256": "e77cb00cf39da98f5473047beef1c7ec7938246cbecf6cf9e7faaa629406f4ed",
+      "initial_export_sha256": "e77cb00cf39da98f5473047beef1c7ec7938246cbecf6cf9e7faaa629406f4ed"
+    },
+    {
+      "source": "android/app/src/main/res/drawable/ic_assistant.xml",
+      "destination": "android/app/src/main/res/drawable/ic_assistant.xml",
+      "source_sha256": "65fa21ae66cd36af74e04fc839369981f7e99115b4ec7af1e92e900a2bb6faee",
+      "initial_export_sha256": "65fa21ae66cd36af74e04fc839369981f7e99115b4ec7af1e92e900a2bb6faee"
+    },
+    {
+      "source": "android/app/src/main/res/values/styles.xml",
+      "destination": "android/app/src/main/res/values/styles.xml",
+      "source_sha256": "216da645e1311619f38c4b3adfeacbee9ea9b4dbc8af3b7b703baa14737a22ca",
+      "initial_export_sha256": "216da645e1311619f38c4b3adfeacbee9ea9b4dbc8af3b7b703baa14737a22ca"
+    },
+    {
+      "source": "android/build.gradle",
+      "destination": "android/build.gradle",
+      "source_sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032",
+      "initial_export_sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032"
+    },
+    {
+      "source": "android/gradle.properties",
+      "destination": "android/gradle.properties",
+      "source_sha256": "4667473ab79d19d7b6d3f7c341c798a60b413fa3aa08587ce81809a58c797904",
+      "initial_export_sha256": "4667473ab79d19d7b6d3f7c341c798a60b413fa3aa08587ce81809a58c797904"
+    },
+    {
+      "source": "android/settings.gradle",
+      "destination": "android/settings.gradle",
+      "source_sha256": "5c3e280a7c0d138fe41bc402d1b137a968a29904ac750415516b7fc9c4d4a47c",
+      "initial_export_sha256": "5c3e280a7c0d138fe41bc402d1b137a968a29904ac750415516b7fc9c4d4a47c"
+    },
+    {
+      "source": "assets/audio/record-start.wav",
+      "destination": "assets/audio/record-start.wav",
+      "source_sha256": "76f9a236f2579a14d0cc99a5862457983d92de0bc950c266abcf616c37429e1c",
+      "initial_export_sha256": "76f9a236f2579a14d0cc99a5862457983d92de0bc950c266abcf616c37429e1c"
+    },
+    {
+      "source": "assets/audio/record-stop.wav",
+      "destination": "assets/audio/record-stop.wav",
+      "source_sha256": "d608f8de5a294de39d23d009dabc873279b959a0c2b2d193bbcc3881664fb4fe",
+      "initial_export_sha256": "d608f8de5a294de39d23d009dabc873279b959a0c2b2d193bbcc3881664fb4fe"
+    },
+    {
+      "source": "assistant/__init__.py",
+      "destination": "assistant/__init__.py",
+      "source_sha256": "f901fc11ccf4f536785a14799ea565caa5afa7c22f125a09ac2d86f42d0a19be",
+      "initial_export_sha256": "f901fc11ccf4f536785a14799ea565caa5afa7c22f125a09ac2d86f42d0a19be"
+    },
+    {
+      "source": "assistant/config.py",
+      "destination": "assistant/config.py",
+      "source_sha256": "0acc15f134375d619508e89fc445b5565a3d2bb07e4cd19f4e617ccc3d77f5d0",
+      "initial_export_sha256": "0acc15f134375d619508e89fc445b5565a3d2bb07e4cd19f4e617ccc3d77f5d0"
+    },
+    {
+      "source": "assistant/control.py",
+      "destination": "assistant/control.py",
+      "source_sha256": "3682ea6b280d254442725c65c58984698c7e6b07a05c8b4e0269ea2cceee47c9",
+      "initial_export_sha256": "3682ea6b280d254442725c65c58984698c7e6b07a05c8b4e0269ea2cceee47c9"
+    },
+    {
+      "source": "assistant/core.py",
+      "destination": "assistant/core.py",
+      "source_sha256": "6dd67f55cd61e4ddfdaf1a19ea6768ea2958fab5aba0d4bff14a7589cbdf6e69",
+      "initial_export_sha256": "6dd67f55cd61e4ddfdaf1a19ea6768ea2958fab5aba0d4bff14a7589cbdf6e69"
+    },
+    {
+      "source": "assistant/diagnostics.py",
+      "destination": "assistant/diagnostics.py",
+      "source_sha256": "cf9f747ece713af2409d01a710eecfec57a708eeba7497f7b2b4ab22f6f179b9",
+      "initial_export_sha256": "cf9f747ece713af2409d01a710eecfec57a708eeba7497f7b2b4ab22f6f179b9"
+    },
+    {
+      "source": "assistant/imaging.py",
+      "destination": "assistant/imaging.py",
+      "source_sha256": "fa83c0af58639873fec5eb6b34632528178d4227db35086277dde2d76482665f",
+      "initial_export_sha256": "fa83c0af58639873fec5eb6b34632528178d4227db35086277dde2d76482665f"
+    },
+    {
+      "source": "assistant/maintenance.py",
+      "destination": "assistant/maintenance.py",
+      "source_sha256": "3b620e691abf85754ae05362b16f4346882b4c602b696b216da2e25ad9b5b6df",
+      "initial_export_sha256": "3b620e691abf85754ae05362b16f4346882b4c602b696b216da2e25ad9b5b6df"
+    },
+    {
+      "source": "assistant/media.py",
+      "destination": "assistant/media.py",
+      "source_sha256": "87a0485b1902aa62fb97fa1ea505ae461eaccbf4ad73af97d3230b9ae8375324",
+      "initial_export_sha256": "87a0485b1902aa62fb97fa1ea505ae461eaccbf4ad73af97d3230b9ae8375324"
+    },
+    {
+      "source": "assistant/pcm.py",
+      "destination": "assistant/pcm.py",
+      "source_sha256": "3d9c04eac54a996f107df27a0bed20142132c812788fc505cb5045bf42250ffc",
+      "initial_export_sha256": "3d9c04eac54a996f107df27a0bed20142132c812788fc505cb5045bf42250ffc"
+    },
+    {
+      "source": "assistant/reader_navigation.py",
+      "destination": "assistant/reader_navigation.py",
+      "source_sha256": "e542a6363013b9434b603261c6e78b432d0917be695bf2edcaf2f8ebb3fff4a0",
+      "initial_export_sha256": "e542a6363013b9434b603261c6e78b432d0917be695bf2edcaf2f8ebb3fff4a0"
+    },
+    {
+      "source": "assistant/reading.py",
+      "destination": "assistant/reading.py",
+      "source_sha256": "5bb19a17f780228299b8132009d8b8728634d032f32f3d626890d47c0c7c4e08",
+      "initial_export_sha256": "5bb19a17f780228299b8132009d8b8728634d032f32f3d626890d47c0c7c4e08"
+    },
+    {
+      "source": "assistant/reply_focus.py",
+      "destination": "assistant/reply_focus.py",
+      "source_sha256": "a832a7e01f13576e70adf0a9f1b8beba3539e14650cc3ef3bb00d62546ff69b0",
+      "initial_export_sha256": "a832a7e01f13576e70adf0a9f1b8beba3539e14650cc3ef3bb00d62546ff69b0"
+    },
+    {
+      "source": "assistant/reply_policy.py",
+      "destination": "assistant/reply_policy.py",
+      "source_sha256": "5d2b98cbcdd5895447c70c01f9a783860a17752f30e9a7be875f484d18e72f4d",
+      "initial_export_sha256": "5d2b98cbcdd5895447c70c01f9a783860a17752f30e9a7be875f484d18e72f4d"
+    },
+    {
+      "source": "assistant/request.py",
+      "destination": "assistant/request.py",
+      "source_sha256": "710bc548403291800c445dbc6178712308090f06d5b84ff2f96e31183ee60300",
+      "initial_export_sha256": "710bc548403291800c445dbc6178712308090f06d5b84ff2f96e31183ee60300"
+    },
+    {
+      "source": "assistant/response_stream.py",
+      "destination": "assistant/response_stream.py",
+      "source_sha256": "cc1277a603284fee20a24fcc7bf19936e10f926cbd2bab7fce2e409c96231f5d",
+      "initial_export_sha256": "cc1277a603284fee20a24fcc7bf19936e10f926cbd2bab7fce2e409c96231f5d"
+    },
+    {
+      "source": "assistant/selection.py",
+      "destination": "assistant/selection.py",
+      "source_sha256": "ec70fdcad0f6163e39cab11d4659ed219da9f4dd020711d1ab5e69f0d18df466",
+      "initial_export_sha256": "ec70fdcad0f6163e39cab11d4659ed219da9f4dd020711d1ab5e69f0d18df466"
+    },
+    {
+      "source": "assistant/server.py",
+      "destination": "assistant/server.py",
+      "source_sha256": "f92536efc611f20781793c4a86c244346bcc8d619ef683bded6d808eaa95895e",
+      "initial_export_sha256": "f92536efc611f20781793c4a86c244346bcc8d619ef683bded6d808eaa95895e"
+    },
+    {
+      "source": "assistant/streaming.py",
+      "destination": "assistant/streaming.py",
+      "source_sha256": "edf2b4a54294a25461b46cbc57a382e0f585e911abe8c1c477e55e7ba220f1a0",
+      "initial_export_sha256": "edf2b4a54294a25461b46cbc57a382e0f585e911abe8c1c477e55e7ba220f1a0"
+    },
+    {
+      "source": "assistant/vision.py",
+      "destination": "assistant/vision.py",
+      "source_sha256": "e207162d37f13ed95e9931c1123951e343257fcd7a9f548d9222b312fcf423c3",
+      "initial_export_sha256": "e207162d37f13ed95e9931c1123951e343257fcd7a9f548d9222b312fcf423c3"
+    },
+    {
+      "source": "assistant/vosk_runtime.py",
+      "destination": "assistant/vosk_runtime.py",
+      "source_sha256": "db76ccb07ae35b293a4bbe291a7e771f934e74e8d9317bc26fa317d8e2879061",
+      "initial_export_sha256": "db76ccb07ae35b293a4bbe291a7e771f934e74e8d9317bc26fa317d8e2879061"
+    },
+    {
+      "source": "assistant/wake.py",
+      "destination": "assistant/wake.py",
+      "source_sha256": "c1a89697694ab2a97dcfaf86dbdf3eec4491d2e7cc270374793339c807afc84a",
+      "initial_export_sha256": "c1a89697694ab2a97dcfaf86dbdf3eec4491d2e7cc270374793339c807afc84a"
+    },
+    {
+      "source": "compat/vivo-y51a/README.md",
+      "destination": "compat/vivo-y51a/README.md",
+      "source_sha256": "9b9f7a30f2b3ea3e722205a92c3efcd404c06dfa70ac6c2d93c1c2bdc8b89118",
+      "initial_export_sha256": "53c0337b3a1a42889f5a64b62441666dc29891ca7a009ef572915db784d1d77b"
+    },
+    {
+      "source": "compat/vivo-y51a/TTS.md",
+      "destination": "compat/vivo-y51a/TTS.md",
+      "source_sha256": "77b3b03299b9713bf7a4e2fd96008bcbbdca319d416e10b192d8cb9e6ab35ead",
+      "initial_export_sha256": "77b3b03299b9713bf7a4e2fd96008bcbbdca319d416e10b192d8cb9e6ab35ead"
+    },
+    {
+      "source": "compat/vivo-y51a/api-client.py",
+      "destination": "compat/vivo-y51a/api-client.py",
+      "source_sha256": "e1490d90e09f90181fa604757c066f48a85eec4cd6f23cf18e18a59459b0f0fa",
+      "initial_export_sha256": "e1490d90e09f90181fa604757c066f48a85eec4cd6f23cf18e18a59459b0f0fa"
+    },
+    {
+      "source": "compat/vivo-y51a/build-api-lite.py",
+      "destination": "compat/vivo-y51a/build-api-lite.py",
+      "source_sha256": "5cfac43cd8a792eeafe1d52587e4828f1ea05b5e30e99aba778e3a7f8cf0a56c",
+      "initial_export_sha256": "5cfac43cd8a792eeafe1d52587e4828f1ea05b5e30e99aba778e3a7f8cf0a56c"
+    },
+    {
+      "source": "compat/vivo-y51a/build-lite-vision-app.py",
+      "destination": "compat/vivo-y51a/build-lite-vision-app.py",
+      "source_sha256": "bc6b53c92417f902c17aba3a5e9d1d06bb902faf582e82dd9c949c965c6c5895",
+      "initial_export_sha256": "bc6b53c92417f902c17aba3a5e9d1d06bb902faf582e82dd9c949c965c6c5895"
+    },
+    {
+      "source": "compat/vivo-y51a/build-neural-tts-compat.py",
+      "destination": "compat/vivo-y51a/build-neural-tts-compat.py",
+      "source_sha256": "6d8489cd0787580ef551c596f92b342ab89928b9c1847940a497d4ce78d31feb",
+      "initial_export_sha256": "6d8489cd0787580ef551c596f92b342ab89928b9c1847940a497d4ce78d31feb"
+    },
+    {
+      "source": "compat/vivo-y51a/build-phone-app.py",
+      "destination": "compat/vivo-y51a/build-phone-app.py",
+      "source_sha256": "0ec6941136e5cfe839b059d82811742a9fc5379c3030302a5c503c99b9a01017",
+      "initial_export_sha256": "3f47099bc8ef1835be6db5a6414eb64be5530577c8b960a596933cbb0c4e7d01"
+    },
+    {
+      "source": "compat/vivo-y51a/deployment/y51a-resume-build.sh",
+      "destination": "compat/vivo-y51a/deployment/y51a-resume-build.sh",
+      "source_sha256": "0865deb76b66962e7ccbf10fb5baa18e7079d05ad22695b3bdb57e11ac9b9d16",
+      "initial_export_sha256": "0865deb76b66962e7ccbf10fb5baa18e7079d05ad22695b3bdb57e11ac9b9d16"
+    },
+    {
+      "source": "compat/vivo-y51a/deployment/y51a-static-backend.sh",
+      "destination": "compat/vivo-y51a/deployment/y51a-static-backend.sh",
+      "source_sha256": "8f1c15e05971377c4861cdbc9605b9617b75e604636dad7bf8211120ea2f6516",
+      "initial_export_sha256": "8f1c15e05971377c4861cdbc9605b9617b75e604636dad7bf8211120ea2f6516"
+    },
+    {
+      "source": "compat/vivo-y51a/elf_sysv_compat.py",
+      "destination": "compat/vivo-y51a/elf_sysv_compat.py",
+      "source_sha256": "e0adada5e2abe7734e33b4ec1f1db49be823d31d0e20bfb6d1f08b0a4b658813",
+      "initial_export_sha256": "e0adada5e2abe7734e33b4ec1f1db49be823d31d0e20bfb6d1f08b0a4b658813"
+    },
+    {
+      "source": "compat/vivo-y51a/hebrew_translation.py",
+      "destination": "compat/vivo-y51a/hebrew_translation.py",
+      "source_sha256": "8a2f94c2224d0118cdbbb305bb8a5388506a34949a537e0fc244e1951eac471e",
+      "initial_export_sha256": "8a2f94c2224d0118cdbbb305bb8a5388506a34949a537e0fc244e1951eac471e"
+    },
+    {
+      "source": "compat/vivo-y51a/patch-hebrew-backend.py",
+      "destination": "compat/vivo-y51a/patch-hebrew-backend.py",
+      "source_sha256": "79a03c2bbd4707cfbb09b31cb4924a05d941dc7932884d874438f382888ec425",
+      "initial_export_sha256": "79a03c2bbd4707cfbb09b31cb4924a05d941dc7932884d874438f382888ec425"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/AndroidManifest.xml",
+      "destination": "compat/vivo-y51a/termux-api-lite/AndroidManifest.xml",
+      "source_sha256": "2a6ab0b0dd516e32b21c1c6723bf4f66da4cc21e70c5cc69c6a28f5e0ee2cf50",
+      "initial_export_sha256": "2a6ab0b0dd516e32b21c1c6723bf4f66da4cc21e70c5cc69c6a28f5e0ee2cf50"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/NOTICE.md",
+      "destination": "compat/vivo-y51a/termux-api-lite/NOTICE.md",
+      "source_sha256": "ef97f64df7d8f254cd56d6cb58278c1026a8dba37fdc20c6866e0d6bce112326",
+      "initial_export_sha256": "ef97f64df7d8f254cd56d6cb58278c1026a8dba37fdc20c6866e0d6bce112326"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/UPSTREAM-README.md",
+      "destination": "compat/vivo-y51a/termux-api-lite/UPSTREAM-README.md",
+      "source_sha256": "438c90da7542a8cc89ace2862d1c80571733719802d5d9ff96f58b31753fbcd2",
+      "initial_export_sha256": "438c90da7542a8cc89ace2862d1c80571733719802d5d9ff96f58b31753fbcd2"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/CompatStatusActivity.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/CompatStatusActivity.java",
+      "source_sha256": "28d07376862fed1a6ad22b38df4d1238f4009d22c37ca35b55afd8a89e469617",
+      "initial_export_sha256": "28d07376862fed1a6ad22b38df4d1238f4009d22c37ca35b55afd8a89e469617"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/MediaPlayerAPI.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/MediaPlayerAPI.java",
+      "source_sha256": "60ff17e1f2e70e9bd6f94f69ee5913dc9c7f8e1cb7882e01ede96b0363d45f36",
+      "initial_export_sha256": "60ff17e1f2e70e9bd6f94f69ee5913dc9c7f8e1cb7882e01ede96b0363d45f36"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/MicRecorderAPI.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/MicRecorderAPI.java",
+      "source_sha256": "b2b8240037269390514a9b9765ccc0d3adb37c1fcdd822bd503afe49aa864ffa",
+      "initial_export_sha256": "b2b8240037269390514a9b9765ccc0d3adb37c1fcdd822bd503afe49aa864ffa"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/TermuxApiReceiver.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/TermuxApiReceiver.java",
+      "source_sha256": "740d8def1346cf7d402ffc6f92a6f36e56824ea17c6c8376bcffc7cb40dfc04a",
+      "initial_export_sha256": "740d8def1346cf7d402ffc6f92a6f36e56824ea17c6c8376bcffc7cb40dfc04a"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/TextToSpeechAPI.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/TextToSpeechAPI.java",
+      "source_sha256": "99fed589b9c6904a7c5008fa75567dc84d646ec63bfbe31a5a07131085444cf5",
+      "initial_export_sha256": "99fed589b9c6904a7c5008fa75567dc84d646ec63bfbe31a5a07131085444cf5"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/util/ResultReturner.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/util/ResultReturner.java",
+      "source_sha256": "dc7b5fb4c94303f0f20f976d5f8bb136bf92496cd3d2cde4eab963f347ceebf9",
+      "initial_export_sha256": "dc7b5fb4c94303f0f20f976d5f8bb136bf92496cd3d2cde4eab963f347ceebf9"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/util/TermuxApiLogger.java",
+      "destination": "compat/vivo-y51a/termux-api-lite/src/com/termux/api/util/TermuxApiLogger.java",
+      "source_sha256": "23d0256b7e162d0e78caddca34631c79fc831bc4bc940abda4c9dcca7ba390bb",
+      "initial_export_sha256": "23d0256b7e162d0e78caddca34631c79fc831bc4bc940abda4c9dcca7ba390bb"
+    },
+    {
+      "source": "compat/vivo-y51a/termux-api-lite/upstream-sha256.json",
+      "destination": "compat/vivo-y51a/termux-api-lite/upstream-sha256.json",
+      "source_sha256": "d42a4d5bfaa4bf0523a36c0d3903ac4b3aa6d87ae6b3dd612a5c11b94b4130b7",
+      "initial_export_sha256": "d42a4d5bfaa4bf0523a36c0d3903ac4b3aa6d87ae6b3dd612a5c11b94b4130b7"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/ApiClientRestartProbe.java",
+      "destination": "compat/vivo-y51a/tests/ApiClientRestartProbe.java",
+      "source_sha256": "e07a59e14acc2bfbf3ff68c69362d9846a5f58c66a33db4e1fe3f20fbd9fae46",
+      "initial_export_sha256": "e07a59e14acc2bfbf3ff68c69362d9846a5f58c66a33db4e1fe3f20fbd9fae46"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/NativeTtsProbe.java",
+      "destination": "compat/vivo-y51a/tests/NativeTtsProbe.java",
+      "source_sha256": "1b668a3e3a47421bfbf97dbe9abae2bb09b5b15fdf13ab72947bd4ab3c0ab524",
+      "initial_export_sha256": "1b668a3e3a47421bfbf97dbe9abae2bb09b5b15fdf13ab72947bd4ab3c0ab524"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/TtsSynthesisProbe.java",
+      "destination": "compat/vivo-y51a/tests/TtsSynthesisProbe.java",
+      "source_sha256": "17a088005cec15431a0ba8bc36d0dfdbbb300b0855a9687516ae436d69f396ff",
+      "initial_export_sha256": "17a088005cec15431a0ba8bc36d0dfdbbb300b0855a9687516ae436d69f396ff"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/build-auth-probe.py",
+      "destination": "compat/vivo-y51a/tests/build-auth-probe.py",
+      "source_sha256": "067415cd0387de7feb7a808083e7d03103e15b5ecedfd56eff04792ccb2f52fa",
+      "initial_export_sha256": "067415cd0387de7feb7a808083e7d03103e15b5ecedfd56eff04792ccb2f52fa"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/build-lite-vision-probe.py",
+      "destination": "compat/vivo-y51a/tests/build-lite-vision-probe.py",
+      "source_sha256": "362d244ef8d009a3bfdf2b79e51763dad5392a02c6400423ce13dbb5acc4eaa9",
+      "initial_export_sha256": "362d244ef8d009a3bfdf2b79e51763dad5392a02c6400423ce13dbb5acc4eaa9"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/build-native-tts-probe.py",
+      "destination": "compat/vivo-y51a/tests/build-native-tts-probe.py",
+      "source_sha256": "8f73c8e5d6d104dc6a122b6f07f4b4704024af8bf0256e853fa254fd70ac518a",
+      "initial_export_sha256": "8f73c8e5d6d104dc6a122b6f07f4b4704024af8bf0256e853fa254fd70ac518a"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/build-tts-probe.py",
+      "destination": "compat/vivo-y51a/tests/build-tts-probe.py",
+      "source_sha256": "23f314850a9edba46d6122421a753a36089906e46a40721349cd035ee0feca70",
+      "initial_export_sha256": "23f314850a9edba46d6122421a753a36089906e46a40721349cd035ee0feca70"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/test_hebrew_translation.py",
+      "destination": "compat/vivo-y51a/tests/test_hebrew_translation.py",
+      "source_sha256": "9f6d48c116e59c59b65a5e19b92fb47c24a2fa2cc3e21b1fc2194accb6d0b205",
+      "initial_export_sha256": "9f6d48c116e59c59b65a5e19b92fb47c24a2fa2cc3e21b1fc2194accb6d0b205"
+    },
+    {
+      "source": "compat/vivo-y51a/tests/test_tts_response.py",
+      "destination": "compat/vivo-y51a/tests/test_tts_response.py",
+      "source_sha256": "6934be6a48e2b59abeab8658beff7df3b76636ce3362936ad8bc138157a54541",
+      "initial_export_sha256": "6934be6a48e2b59abeab8658beff7df3b76636ce3362936ad8bc138157a54541"
+    },
+    {
+      "source": "compat/vivo-y51a/tts_legacy_libc.c",
+      "destination": "compat/vivo-y51a/tts_legacy_libc.c",
+      "source_sha256": "724902ae5ca447df5919f5602ad89f088552a26584a7be43f7dd136bdbbbd56d",
+      "initial_export_sha256": "724902ae5ca447df5919f5602ad89f088552a26584a7be43f7dd136bdbbbd56d"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/README.md",
+      "destination": "compat/vivo-y51a/vision-lite/README.md",
+      "source_sha256": "6e26c71ec711540b12c74caa0636ea2c5e8f0a67302a11e660ca546805754823",
+      "initial_export_sha256": "6e26c71ec711540b12c74caa0636ea2c5e8f0a67302a11e660ca546805754823"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/THIRD_PARTY_NOTICES.txt",
+      "destination": "compat/vivo-y51a/vision-lite/THIRD_PARTY_NOTICES.txt",
+      "source_sha256": "c38be6e28425e024fc17fc2370e025d7f97376d74647878171affeb7362f2f87",
+      "initial_export_sha256": "c38be6e28425e024fc17fc2370e025d7f97376d74647878171affeb7362f2f87"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/categories.tsv",
+      "destination": "compat/vivo-y51a/vision-lite/categories.tsv",
+      "source_sha256": "56e8a85115d4bef6d71e2a8598031bd8fe7a1af49d0a2ec92d1b6f8342314e60",
+      "initial_export_sha256": "56e8a85115d4bef6d71e2a8598031bd8fe7a1af49d0a2ec92d1b6f8342314e60"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteObjectDetector.java",
+      "destination": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteObjectDetector.java",
+      "source_sha256": "f5e7014c54bc389074d7f7a8385c037580a8a61ee55383b9407227b69c460988",
+      "initial_export_sha256": "f5e7014c54bc389074d7f7a8385c037580a8a61ee55383b9407227b69c460988"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteVisionActivity.java",
+      "destination": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteVisionActivity.java",
+      "source_sha256": "4e7c9cc00340d66348f5bab3414e5dd9d4f6ac7493b2e1d0ef74fceacb0457fa",
+      "initial_export_sha256": "4e7c9cc00340d66348f5bab3414e5dd9d4f6ac7493b2e1d0ef74fceacb0457fa"
+    },
+    {
+      "source": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteVisionProbe.java",
+      "destination": "compat/vivo-y51a/vision-lite/src/local/phone/assistant/LiteVisionProbe.java",
+      "source_sha256": "4a64a1b3be3a31e45c3acd15fa6b9b0050e03ae80fb28d285b9209e425411fcc",
+      "initial_export_sha256": "4a64a1b3be3a31e45c3acd15fa6b9b0050e03ae80fb28d285b9209e425411fcc"
+    },
+    {
+      "source": "requirements.txt",
+      "destination": "requirements.txt",
+      "source_sha256": "8790af822acdd6ec5205452eaa1a16abd930ff6cfbaa41d288f73b50e7d873be",
+      "initial_export_sha256": "8790af822acdd6ec5205452eaa1a16abd930ff6cfbaa41d288f73b50e7d873be"
+    },
+    {
+      "source": "scripts/adb-device.py",
+      "destination": "scripts/adb-device.py",
+      "source_sha256": "d47b86bfacaa53e37ec45f28dc3d60b71669cf0ea8dff9e69de105dff9cdf1d4",
+      "initial_export_sha256": "d47b86bfacaa53e37ec45f28dc3d60b71669cf0ea8dff9e69de105dff9cdf1d4"
+    },
+    {
+      "source": "scripts/adb-vision-report.py",
+      "destination": "scripts/adb-vision-report.py",
+      "source_sha256": "ad219cbf49b7c662fe460b15c85f73726f7034d296d2f328127f02257adc9a1f",
+      "initial_export_sha256": "666c0cbd7d187a79c38022a0727f2df4e941a724603daf840adb02ae45646c6b"
+    },
+    {
+      "source": "scripts/adb-vision.py",
+      "destination": "scripts/adb-vision.py",
+      "source_sha256": "1c231ab532d6b58c66f4d598cf8214ecb6d35e7a911c8812cacd9382b34ba2e6",
+      "initial_export_sha256": "3dda26cd88568621c5a909fc4656083a90bc1eecd3c74cf32d599f118c119e86"
+    },
+    {
+      "source": "scripts/android-build.py",
+      "destination": "scripts/android-build.py",
+      "source_sha256": "f6b3082408365fcfdada181c172f29c1094a7ff5c73a2f4834f2a244e94730bd",
+      "initial_export_sha256": "f6b3082408365fcfdada181c172f29c1094a7ff5c73a2f4834f2a244e94730bd"
+    },
+    {
+      "source": "scripts/apply-update.py",
+      "destination": "scripts/apply-update.py",
+      "source_sha256": "15d3cefae32231a0bc9a828c03b7d9588c81b74f2e6f073a8fd36cd69df196bb",
+      "initial_export_sha256": "15d3cefae32231a0bc9a828c03b7d9588c81b74f2e6f073a8fd36cd69df196bb"
+    },
+    {
+      "source": "scripts/asr-server.sh",
+      "destination": "scripts/asr-server.sh",
+      "source_sha256": "4e2435343f03e34e57952e2dc7b75b1d98654397bb2405bef1500bf1f6fefa3b",
+      "initial_export_sha256": "4e2435343f03e34e57952e2dc7b75b1d98654397bb2405bef1500bf1f6fefa3b"
+    },
+    {
+      "source": "scripts/benchmark-asr.py",
+      "destination": "scripts/benchmark-asr.py",
+      "source_sha256": "352bbd858198f682475cc932414ec696460b28822104c6907b12cf4719162e30",
+      "initial_export_sha256": "352bbd858198f682475cc932414ec696460b28822104c6907b12cf4719162e30"
+    },
+    {
+      "source": "scripts/build-apk-offline.py",
+      "destination": "scripts/build-apk-offline.py",
+      "source_sha256": "cfc77b1925828c760e8988feb8703dbb6598a1ed37d8833b56294063c2c52988",
+      "initial_export_sha256": "cfc77b1925828c760e8988feb8703dbb6598a1ed37d8833b56294063c2c52988"
+    },
+    {
+      "source": "scripts/build-apk.sh",
+      "destination": "scripts/build-apk.sh",
+      "source_sha256": "a62553496ac33f48d9ba601fd125634642d69bf4aa3664f03591cd97f52db162",
+      "initial_export_sha256": "a62553496ac33f48d9ba601fd125634642d69bf4aa3664f03591cd97f52db162"
+    },
+    {
+      "source": "scripts/check-device-environment.py",
+      "destination": "scripts/check-device-environment.py",
+      "source_sha256": "e43cb25fe7ad7322caab447c6c37b115bd2751efe2bc821a8f18539678568b97",
+      "initial_export_sha256": "e43cb25fe7ad7322caab447c6c37b115bd2751efe2bc821a8f18539678568b97"
+    },
+    {
+      "source": "scripts/configure-vosk-preview.py",
+      "destination": "scripts/configure-vosk-preview.py",
+      "source_sha256": "54a8ff62ba3c17a122391c9e1a3df489882152dd852c366ae5259a767af31f3e",
+      "initial_export_sha256": "54a8ff62ba3c17a122391c9e1a3df489882152dd852c366ae5259a767af31f3e"
+    },
+    {
+      "source": "scripts/dependencies.py",
+      "destination": "scripts/dependencies.py",
+      "source_sha256": "b3ab7c86957da5c3902e901ea7dc92e5776bea4eb952f6568871d02b1c64f70e",
+      "initial_export_sha256": "b3ab7c86957da5c3902e901ea7dc92e5776bea4eb952f6568871d02b1c64f70e"
+    },
+    {
+      "source": "scripts/deploy-asr-preview.py",
+      "destination": "scripts/deploy-asr-preview.py",
+      "source_sha256": "2b1b4385d6086bfb5dbdd64500a3eaf24264135cab207a346595f678aa3cb3b1",
+      "initial_export_sha256": "aec982250604a3cea61d44976e6b3be3230ba0b041a633d4c6bdbb59dc6657b0"
+    },
+    {
+      "source": "scripts/doctor.py",
+      "destination": "scripts/doctor.py",
+      "source_sha256": "1c594759d29799eb7dc2a3f75bb44f016cb3d8ba89b99ed52837deac76634918",
+      "initial_export_sha256": "1c594759d29799eb7dc2a3f75bb44f016cb3d8ba89b99ed52837deac76634918"
+    },
+    {
+      "source": "scripts/install-ocr-data.py",
+      "destination": "scripts/install-ocr-data.py",
+      "source_sha256": "712806e230ec52f3cba5aefb31d2a9fa1d95b5902386ca11196f2a609df87fa4",
+      "initial_export_sha256": "712806e230ec52f3cba5aefb31d2a9fa1d95b5902386ca11196f2a609df87fa4"
+    },
+    {
+      "source": "scripts/install-reading-support.sh",
+      "destination": "scripts/install-reading-support.sh",
+      "source_sha256": "95f36ccc713e090865f3b8dea142ee2723753ae48e90566e87e1eca3b86a8d7f",
+      "initial_export_sha256": "95f36ccc713e090865f3b8dea142ee2723753ae48e90566e87e1eca3b86a8d7f"
+    },
+    {
+      "source": "scripts/install-termux-boot.py",
+      "destination": "scripts/install-termux-boot.py",
+      "source_sha256": "5eae7c772321b0b649abeeeb82d3a537af7aea676109cf20c2f3a542bdfca7da",
+      "initial_export_sha256": "5eae7c772321b0b649abeeeb82d3a537af7aea676109cf20c2f3a542bdfca7da"
+    },
+    {
+      "source": "scripts/install-text-support.sh",
+      "destination": "scripts/install-text-support.sh",
+      "source_sha256": "7a03b47ff178984dd44164a9b0b4536bd98d6ad0b6e99ae5adffba16c3ca88eb",
+      "initial_export_sha256": "7a03b47ff178984dd44164a9b0b4536bd98d6ad0b6e99ae5adffba16c3ca88eb"
+    },
+    {
+      "source": "scripts/install-vision.py",
+      "destination": "scripts/install-vision.py",
+      "source_sha256": "230c227d17ea7f8ed44b5ac97312856abe9412193c73134ff8de2e0e1fa1fc86",
+      "initial_export_sha256": "230c227d17ea7f8ed44b5ac97312856abe9412193c73134ff8de2e0e1fa1fc86"
+    },
+    {
+      "source": "scripts/maintain-local.py",
+      "destination": "scripts/maintain-local.py",
+      "source_sha256": "464ac7efffc3ece69cc6522495d77954550da32d8fc7a008ad9772cc12057e48",
+      "initial_export_sha256": "464ac7efffc3ece69cc6522495d77954550da32d8fc7a008ad9772cc12057e48"
+    },
+    {
+      "source": "scripts/observe-health.py",
+      "destination": "scripts/observe-health.py",
+      "source_sha256": "2894e33f00dac7cb062462107330f9fb0b3d617950af53261305912b1d14489b",
+      "initial_export_sha256": "2894e33f00dac7cb062462107330f9fb0b3d617950af53261305912b1d14489b"
+    },
+    {
+      "source": "scripts/offline-asr-worker.py",
+      "destination": "scripts/offline-asr-worker.py",
+      "source_sha256": "906e7be0702b0d9027c3afe46ab2c92f34019be7f779d0f21350ab011aa5894d",
+      "initial_export_sha256": "906e7be0702b0d9027c3afe46ab2c92f34019be7f779d0f21350ab011aa5894d"
+    },
+    {
+      "source": "scripts/package.py",
+      "destination": "scripts/package.py",
+      "source_sha256": "134808bacfd680849fa0eebfc60b26f574befac632e2dffa860d46329c756d0d",
+      "initial_export_sha256": "134808bacfd680849fa0eebfc60b26f574befac632e2dffa860d46329c756d0d"
+    },
+    {
+      "source": "scripts/prepare-asr-review.py",
+      "destination": "scripts/prepare-asr-review.py",
+      "source_sha256": "764f7ea620b829fb972edb86304f19d9cef1fb7fe6903bb143dc2055637d54ba",
+      "initial_export_sha256": "764f7ea620b829fb972edb86304f19d9cef1fb7fe6903bb143dc2055637d54ba"
+    },
+    {
+      "source": "scripts/prepare-asr-trial.py",
+      "destination": "scripts/prepare-asr-trial.py",
+      "source_sha256": "b91cee4a879573a3669f5ff8e5fface29705a79d8bc3c72d8aa28d13de5e2dd7",
+      "initial_export_sha256": "3d9b9643d3610dcdb378a1b238d3f099378508d67b2c33f7caf55fb08c988015"
+    },
+    {
+      "source": "scripts/probe-speech-services.py",
+      "destination": "scripts/probe-speech-services.py",
+      "source_sha256": "e76fb0db0d8b490c12fdf722fcc7c775c6e756649b710ad6d273207a36f78f46",
+      "initial_export_sha256": "e76fb0db0d8b490c12fdf722fcc7c775c6e756649b710ad6d273207a36f78f46"
+    },
+    {
+      "source": "scripts/probe-voice-ui.py",
+      "destination": "scripts/probe-voice-ui.py",
+      "source_sha256": "d263b6c2439d78e4474ece8ae68fbeec046c9605b69bebb74cf0e937e4c9e529",
+      "initial_export_sha256": "d263b6c2439d78e4474ece8ae68fbeec046c9605b69bebb74cf0e937e4c9e529"
+    },
+    {
+      "source": "scripts/score-asr-report.py",
+      "destination": "scripts/score-asr-report.py",
+      "source_sha256": "8b6077f62d44a283014726dd07c61516e796d015b9f5c51864a0263a13c54cdf",
+      "initial_export_sha256": "8b6077f62d44a283014726dd07c61516e796d015b9f5c51864a0263a13c54cdf"
+    },
+    {
+      "source": "scripts/service.sh",
+      "destination": "scripts/service.sh",
+      "source_sha256": "5dc6ea844531375a34d162f5b8af795890adfff40ed9c102a3e43dd2b83d7598",
+      "initial_export_sha256": "5dc6ea844531375a34d162f5b8af795890adfff40ed9c102a3e43dd2b83d7598"
+    },
+    {
+      "source": "scripts/setup-reader-vision.sh",
+      "destination": "scripts/setup-reader-vision.sh",
+      "source_sha256": "2e4f93f1cde8e069cb31b06db4ff39d09bed0f750994cd84b8b0ac7a468b5338",
+      "initial_export_sha256": "2e4f93f1cde8e069cb31b06db4ff39d09bed0f750994cd84b8b0ac7a468b5338"
+    },
+    {
+      "source": "scripts/setup-startup.py",
+      "destination": "scripts/setup-startup.py",
+      "source_sha256": "ff61c349a65ea69bde85776f7baabc901066215a3690b4923772f5343e39c9ab",
+      "initial_export_sha256": "ff61c349a65ea69bde85776f7baabc901066215a3690b4923772f5343e39c9ab"
+    },
+    {
+      "source": "scripts/summarize-health.py",
+      "destination": "scripts/summarize-health.py",
+      "source_sha256": "8e4866b026c4b0b02567c1dcff1a7f994fe27d3a46e482242e3eeaf217e16121",
+      "initial_export_sha256": "8e4866b026c4b0b02567c1dcff1a7f994fe27d3a46e482242e3eeaf217e16121"
+    },
+    {
+      "source": "scripts/termux-bridge.py",
+      "destination": "scripts/termux-bridge.py",
+      "source_sha256": "621832d41801eb35349c18caa0302d4aaa17627ec1016380d4057f05de0e8bb1",
+      "initial_export_sha256": "621832d41801eb35349c18caa0302d4aaa17627ec1016380d4057f05de0e8bb1"
+    },
+    {
+      "source": "scripts/trial-offline-asr.py",
+      "destination": "scripts/trial-offline-asr.py",
+      "source_sha256": "9bbe8b182ccf894a142aa1472fe897001e6e39d1619ffb37f0717de9dd508fe1",
+      "initial_export_sha256": "4c2ea807615affe738454d7d2a22f8448359b92d946bc1f29f416156730a1ad4"
+    },
+    {
+      "source": "scripts/verify-app.py",
+      "destination": "scripts/verify-app.py",
+      "source_sha256": "ab2383046e719cb06aae1792679de00f62ce75e32806e6a0a35412600ba7949a",
+      "initial_export_sha256": "ab2383046e719cb06aae1792679de00f62ce75e32806e6a0a35412600ba7949a"
+    },
+    {
+      "source": "scripts/verify-phase1.py",
+      "destination": "scripts/verify-phase1.py",
+      "source_sha256": "0af58405f5cd1d113ae80aa7d62893a9792d999dd40bbb84ff25e5ad9adbb577",
+      "initial_export_sha256": "0af58405f5cd1d113ae80aa7d62893a9792d999dd40bbb84ff25e5ad9adbb577"
+    },
+    {
+      "source": "scripts/verify-startup.py",
+      "destination": "scripts/verify-startup.py",
+      "source_sha256": "d4d9a946787d5378ea142868f232c661406193f998c9d644795889e7706e8ed4",
+      "initial_export_sha256": "d4d9a946787d5378ea142868f232c661406193f998c9d644795889e7706e8ed4"
+    },
+    {
+      "source": "tests/test_adb_script.py",
+      "destination": "tests/test_adb_script.py",
+      "source_sha256": "3c68368d5e4613b50a7901e280f2641ba150eec248357c797951144cd9b88b14",
+      "initial_export_sha256": "3c68368d5e4613b50a7901e280f2641ba150eec248357c797951144cd9b88b14"
+    },
+    {
+      "source": "tests/test_android_build.py",
+      "destination": "tests/test_android_build.py",
+      "source_sha256": "65f37a9fdaa648531f1d5cebed4650f9ae99a61b507115f982809142383e3c2f",
+      "initial_export_sha256": "65f37a9fdaa648531f1d5cebed4650f9ae99a61b507115f982809142383e3c2f"
+    },
+    {
+      "source": "tests/test_app_verifier.py",
+      "destination": "tests/test_app_verifier.py",
+      "source_sha256": "a4d983242e0fdc6e155d13ca0aad8085af43676657011b7c86d51326566047c9",
+      "initial_export_sha256": "a4d983242e0fdc6e155d13ca0aad8085af43676657011b7c86d51326566047c9"
+    },
+    {
+      "source": "tests/test_asr_handoff.py",
+      "destination": "tests/test_asr_handoff.py",
+      "source_sha256": "587fb122b67b022e0a63ce361de148755484c01f9e332fd36a8bc9211d4fc091",
+      "initial_export_sha256": "587fb122b67b022e0a63ce361de148755484c01f9e332fd36a8bc9211d4fc091"
+    },
+    {
+      "source": "tests/test_asr_review.py",
+      "destination": "tests/test_asr_review.py",
+      "source_sha256": "9abf85721246faf53578116bcd86592ed20a97e8c3a5b978a9db0f45c85ad7f6",
+      "initial_export_sha256": "9abf85721246faf53578116bcd86592ed20a97e8c3a5b978a9db0f45c85ad7f6"
+    },
+    {
+      "source": "tests/test_asr_scoring.py",
+      "destination": "tests/test_asr_scoring.py",
+      "source_sha256": "ab61800c45eac040960f4ade99cd4548f25efadb7b16e488cff47c7d251f5a0a",
+      "initial_export_sha256": "ab61800c45eac040960f4ade99cd4548f25efadb7b16e488cff47c7d251f5a0a"
+    },
+    {
+      "source": "tests/test_audio_sessions.py",
+      "destination": "tests/test_audio_sessions.py",
+      "source_sha256": "13f896efba893f448f53f9d6da6bfb4054ed9f91a23d8cba124e5c8357757a23",
+      "initial_export_sha256": "13f896efba893f448f53f9d6da6bfb4054ed9f91a23d8cba124e5c8357757a23"
+    },
+    {
+      "source": "tests/test_backup_io_java.py",
+      "destination": "tests/test_backup_io_java.py",
+      "source_sha256": "9470281e14a15a36830de60793c9e04744f1f1e65fe53ee4d5389d985feec98e",
+      "initial_export_sha256": "9470281e14a15a36830de60793c9e04744f1f1e65fe53ee4d5389d985feec98e"
+    },
+    {
+      "source": "tests/test_backup_transfer.py",
+      "destination": "tests/test_backup_transfer.py",
+      "source_sha256": "41740954fdb97a7f268918fa8fb841c8072e61c04dd930f6994279cc1d5c551d",
+      "initial_export_sha256": "41740954fdb97a7f268918fa8fb841c8072e61c04dd930f6994279cc1d5c551d"
+    },
+    {
+      "source": "tests/test_core.py",
+      "destination": "tests/test_core.py",
+      "source_sha256": "4137b2f0aa21545586e49262a9a2823563da460a7cc71887bd03b6e7cbe71e71",
+      "initial_export_sha256": "4137b2f0aa21545586e49262a9a2823563da460a7cc71887bd03b6e7cbe71e71"
+    },
+    {
+      "source": "tests/test_diagnostics.py",
+      "destination": "tests/test_diagnostics.py",
+      "source_sha256": "d00d86e7dce3dc80c885f8ef94d20fc830b717a34b672169dfd3292e715fc178",
+      "initial_export_sha256": "d00d86e7dce3dc80c885f8ef94d20fc830b717a34b672169dfd3292e715fc178"
+    },
+    {
+      "source": "tests/test_health_summary.py",
+      "destination": "tests/test_health_summary.py",
+      "source_sha256": "a7a5cf586c94f806b0857b41b403c0507d72b98da6c5707433392923e9caceca",
+      "initial_export_sha256": "a7a5cf586c94f806b0857b41b403c0507d72b98da6c5707433392923e9caceca"
+    },
+    {
+      "source": "tests/test_http.py",
+      "destination": "tests/test_http.py",
+      "source_sha256": "7a6b6811401e4186bafbff5d8799c3159a3d8cf7b4fdb11f2469f34bf8901bfc",
+      "initial_export_sha256": "7a6b6811401e4186bafbff5d8799c3159a3d8cf7b4fdb11f2469f34bf8901bfc"
+    },
+    {
+      "source": "tests/test_http_memory.py",
+      "destination": "tests/test_http_memory.py",
+      "source_sha256": "6382536e78181957577e5311346108a344b9a2bd890b282cd5e3b55347e95ab2",
+      "initial_export_sha256": "6382536e78181957577e5311346108a344b9a2bd890b282cd5e3b55347e95ab2"
+    },
+    {
+      "source": "tests/test_imaging.py",
+      "destination": "tests/test_imaging.py",
+      "source_sha256": "fe1d183431307c5d6d0f59b5328d5a12b6ebadf34c1f33aabea5d316755ffb5c",
+      "initial_export_sha256": "fe1d183431307c5d6d0f59b5328d5a12b6ebadf34c1f33aabea5d316755ffb5c"
+    },
+    {
+      "source": "tests/test_install_boot.py",
+      "destination": "tests/test_install_boot.py",
+      "source_sha256": "e2e96734fb11deb3cf175539d7ae1ae1e87c7338e5c57065c26353c211199263",
+      "initial_export_sha256": "e2e96734fb11deb3cf175539d7ae1ae1e87c7338e5c57065c26353c211199263"
+    },
+    {
+      "source": "tests/test_llm_prewarm.py",
+      "destination": "tests/test_llm_prewarm.py",
+      "source_sha256": "3b094a379bc388fe9624ce597eb358292cd591fad7af45261864f19d15247410",
+      "initial_export_sha256": "3b094a379bc388fe9624ce597eb358292cd591fad7af45261864f19d15247410"
+    },
+    {
+      "source": "tests/test_local_text_drafts_java.py",
+      "destination": "tests/test_local_text_drafts_java.py",
+      "source_sha256": "1f600f63a3663603564004fb727e2d31809981143ddb81a63b7a91b5014defef",
+      "initial_export_sha256": "1f600f63a3663603564004fb727e2d31809981143ddb81a63b7a91b5014defef"
+    },
+    {
+      "source": "tests/test_maintenance.py",
+      "destination": "tests/test_maintenance.py",
+      "source_sha256": "846b6d678b90224832a2748d1d60c2c8b64e2a655493781b4949a651e807d134",
+      "initial_export_sha256": "846b6d678b90224832a2748d1d60c2c8b64e2a655493781b4949a651e807d134"
+    },
+    {
+      "source": "tests/test_media.py",
+      "destination": "tests/test_media.py",
+      "source_sha256": "2f03692dcbebd720a125c74cf8d6a910b0dd4d420a68c4c769800ca89edf8277",
+      "initial_export_sha256": "2f03692dcbebd720a125c74cf8d6a910b0dd4d420a68c4c769800ca89edf8277"
+    },
+    {
+      "source": "tests/test_media_incremental.py",
+      "destination": "tests/test_media_incremental.py",
+      "source_sha256": "6b3713a3ec2464206e16ddc1ee6637c6e8d18914aaddcd7679c27819111f8d99",
+      "initial_export_sha256": "6b3713a3ec2464206e16ddc1ee6637c6e8d18914aaddcd7679c27819111f8d99"
+    },
+    {
+      "source": "tests/test_offline_asr_trial.py",
+      "destination": "tests/test_offline_asr_trial.py",
+      "source_sha256": "a43116b687480e439df8b7c598f3bf92098bdc20442f6da637383ec26299f510",
+      "initial_export_sha256": "a43116b687480e439df8b7c598f3bf92098bdc20442f6da637383ec26299f510"
+    },
+    {
+      "source": "tests/test_pcm_capture.py",
+      "destination": "tests/test_pcm_capture.py",
+      "source_sha256": "7677567f5424098a57489fa5a2573c2844f8b6ea1347c6fc43af09cac510c383",
+      "initial_export_sha256": "7677567f5424098a57489fa5a2573c2844f8b6ea1347c6fc43af09cac510c383"
+    },
+    {
+      "source": "tests/test_pcm_endpoint_java.py",
+      "destination": "tests/test_pcm_endpoint_java.py",
+      "source_sha256": "564d305a467fbf0a244703c726ef28b6a900a871b9243975348e5ca2afca8bd0",
+      "initial_export_sha256": "564d305a467fbf0a244703c726ef28b6a900a871b9243975348e5ca2afca8bd0"
+    },
+    {
+      "source": "tests/test_pcm_stream_sender_java.py",
+      "destination": "tests/test_pcm_stream_sender_java.py",
+      "source_sha256": "d8121fec92e6c0c29761ff5c4d756be5d503791ff37eb12ba8187c569f7b4a10",
+      "initial_export_sha256": "d8121fec92e6c0c29761ff5c4d756be5d503791ff37eb12ba8187c569f7b4a10"
+    },
+    {
+      "source": "tests/test_pcm_streaming.py",
+      "destination": "tests/test_pcm_streaming.py",
+      "source_sha256": "19194966158cede0a63d84469817949675fa34de86ae5772169cadb2f62896e2",
+      "initial_export_sha256": "19194966158cede0a63d84469817949675fa34de86ae5772169cadb2f62896e2"
+    },
+    {
+      "source": "tests/test_pcm_wave_java.py",
+      "destination": "tests/test_pcm_wave_java.py",
+      "source_sha256": "c0384ea5d2753d4d0914e796585faea17cb7190eebd92ae71d4ffd9f1e58fe3a",
+      "initial_export_sha256": "c0384ea5d2753d4d0914e796585faea17cb7190eebd92ae71d4ffd9f1e58fe3a"
+    },
+    {
+      "source": "tests/test_phase1_verifier.py",
+      "destination": "tests/test_phase1_verifier.py",
+      "source_sha256": "46a9074c343d46d7e01214f3510f3b2db6aa30a47851690e24bee8246981ec87",
+      "initial_export_sha256": "46a9074c343d46d7e01214f3510f3b2db6aa30a47851690e24bee8246981ec87"
+    },
+    {
+      "source": "tests/test_photo_editor_java.py",
+      "destination": "tests/test_photo_editor_java.py",
+      "source_sha256": "f46151e6c0f3647e39bd44b2d71dd42a24ef6140209cfdd47c84761dbc150e81",
+      "initial_export_sha256": "f46151e6c0f3647e39bd44b2d71dd42a24ef6140209cfdd47c84761dbc150e81"
+    },
+    {
+      "source": "tests/test_reader_navigation.py",
+      "destination": "tests/test_reader_navigation.py",
+      "source_sha256": "cc2118fbba74de0d18463995959068b6bb12e17222d90128ffb03650e9b90930",
+      "initial_export_sha256": "cc2118fbba74de0d18463995959068b6bb12e17222d90128ffb03650e9b90930"
+    },
+    {
+      "source": "tests/test_reader_read_requests_java.py",
+      "destination": "tests/test_reader_read_requests_java.py",
+      "source_sha256": "140801c86ac2e0af3fd5eedee45d6f1576a84fdbc3b4175a23052a40e5261d1c",
+      "initial_export_sha256": "140801c86ac2e0af3fd5eedee45d6f1576a84fdbc3b4175a23052a40e5261d1c"
+    },
+    {
+      "source": "tests/test_reader_segments_java.py",
+      "destination": "tests/test_reader_segments_java.py",
+      "source_sha256": "5ccb5dc665d9409a470a56b937ac81c14ad84bbab236568043ef21cf29faa3c2",
+      "initial_export_sha256": "5ccb5dc665d9409a470a56b937ac81c14ad84bbab236568043ef21cf29faa3c2"
+    },
+    {
+      "source": "tests/test_reader_text_transfer_java.py",
+      "destination": "tests/test_reader_text_transfer_java.py",
+      "source_sha256": "ca8c60778488f5d79b70aa63b71ece0eac87385b5129261a250ea986a9b6f26d",
+      "initial_export_sha256": "ca8c60778488f5d79b70aa63b71ece0eac87385b5129261a250ea986a9b6f26d"
+    },
+    {
+      "source": "tests/test_reader_timer_java.py",
+      "destination": "tests/test_reader_timer_java.py",
+      "source_sha256": "39f9669d6241a52216e5012d6beeec15c1f2d24b329b07af246cc6bf244a0cc3",
+      "initial_export_sha256": "39f9669d6241a52216e5012d6beeec15c1f2d24b329b07af246cc6bf244a0cc3"
+    },
+    {
+      "source": "tests/test_reading.py",
+      "destination": "tests/test_reading.py",
+      "source_sha256": "c4f253e6548eeba43ea9dcd65b58b56e8614ae27b07095d3f6f1e43a87357b09",
+      "initial_export_sha256": "c4f253e6548eeba43ea9dcd65b58b56e8614ae27b07095d3f6f1e43a87357b09"
+    },
+    {
+      "source": "tests/test_reply_expand.py",
+      "destination": "tests/test_reply_expand.py",
+      "source_sha256": "9731d1eb2cbe6afc61c70e2bac834bc1a1990173f2b7b45d40be2d7b8437ced9",
+      "initial_export_sha256": "9731d1eb2cbe6afc61c70e2bac834bc1a1990173f2b7b45d40be2d7b8437ced9"
+    },
+    {
+      "source": "tests/test_reply_focus.py",
+      "destination": "tests/test_reply_focus.py",
+      "source_sha256": "da02fd82e3243fd876cfe62887b17ccd2028e1c44209c4b271a382bd10e2ded7",
+      "initial_export_sha256": "da02fd82e3243fd876cfe62887b17ccd2028e1c44209c4b271a382bd10e2ded7"
+    },
+    {
+      "source": "tests/test_reply_policy.py",
+      "destination": "tests/test_reply_policy.py",
+      "source_sha256": "c1ae98b828d3edff593359f8dea41f7c08004b51f887a8fecb388d38aa2edd3f",
+      "initial_export_sha256": "c1ae98b828d3edff593359f8dea41f7c08004b51f887a8fecb388d38aa2edd3f"
+    },
+    {
+      "source": "tests/test_response_stream.py",
+      "destination": "tests/test_response_stream.py",
+      "source_sha256": "b42def9462193899e1064c0314cba179bc468b7f4418c2bf3cfa5ef3964a2c65",
+      "initial_export_sha256": "b42def9462193899e1064c0314cba179bc468b7f4418c2bf3cfa5ef3964a2c65"
+    },
+    {
+      "source": "tests/test_selection.py",
+      "destination": "tests/test_selection.py",
+      "source_sha256": "7b832d81780b16a3818b8379796fefa2a04d3b97014b168343fe98fa5f0aadcd",
+      "initial_export_sha256": "7b832d81780b16a3818b8379796fefa2a04d3b97014b168343fe98fa5f0aadcd"
+    },
+    {
+      "source": "tests/test_speech_probe.py",
+      "destination": "tests/test_speech_probe.py",
+      "source_sha256": "b63686cb9ba2b67f64f493c25ac8e9c1d2ba5eeff7de448ad6cbc32c5dd51067",
+      "initial_export_sha256": "b63686cb9ba2b67f64f493c25ac8e9c1d2ba5eeff7de448ad6cbc32c5dd51067"
+    },
+    {
+      "source": "tests/test_task_presentation_java.py",
+      "destination": "tests/test_task_presentation_java.py",
+      "source_sha256": "b9224625fea0e905349c0f5ad2100d1d3519214d9dcf68d2133424c1fc5779a6",
+      "initial_export_sha256": "b9224625fea0e905349c0f5ad2100d1d3519214d9dcf68d2133424c1fc5779a6"
+    },
+    {
+      "source": "tests/test_termux_bridge.py",
+      "destination": "tests/test_termux_bridge.py",
+      "source_sha256": "63ce4dcbce05fb5ddaec3a40842d7f91a3fa0816e7e1c5f95bc8c02ed01c55d3",
+      "initial_export_sha256": "63ce4dcbce05fb5ddaec3a40842d7f91a3fa0816e7e1c5f95bc8c02ed01c55d3"
+    },
+    {
+      "source": "tests/test_update.py",
+      "destination": "tests/test_update.py",
+      "source_sha256": "b342c9701fa505d75a5375ce147cb6204b5146017ce7f37ff68b6890bef42c81",
+      "initial_export_sha256": "b342c9701fa505d75a5375ce147cb6204b5146017ce7f37ff68b6890bef42c81"
+    },
+    {
+      "source": "tests/test_verify_startup.py",
+      "destination": "tests/test_verify_startup.py",
+      "source_sha256": "ed5b3b426e0774939367143563846dfab72beb983ba013fc9d024511a035734d",
+      "initial_export_sha256": "ed5b3b426e0774939367143563846dfab72beb983ba013fc9d024511a035734d"
+    },
+    {
+      "source": "tests/test_vision.py",
+      "destination": "tests/test_vision.py",
+      "source_sha256": "6acb41e51fae493676d58aac68b3060df3860390660a0875e04dd464496ac14a",
+      "initial_export_sha256": "6acb41e51fae493676d58aac68b3060df3860390660a0875e04dd464496ac14a"
+    },
+    {
+      "source": "tests/test_vision_diagnostics.py",
+      "destination": "tests/test_vision_diagnostics.py",
+      "source_sha256": "fb0ca3259c4f6057c3a22a58c2192ddea0dbde3f142bdc40d67db1a32302a283",
+      "initial_export_sha256": "fb0ca3259c4f6057c3a22a58c2192ddea0dbde3f142bdc40d67db1a32302a283"
+    },
+    {
+      "source": "tests/test_vision_install.py",
+      "destination": "tests/test_vision_install.py",
+      "source_sha256": "e17b6a5d7bd7d84e0a8364c1f0e776a5084306140baba2a161473802b512d859",
+      "initial_export_sha256": "e17b6a5d7bd7d84e0a8364c1f0e776a5084306140baba2a161473802b512d859"
+    },
+    {
+      "source": "tests/test_voice_review.py",
+      "destination": "tests/test_voice_review.py",
+      "source_sha256": "9f3c1381943c7e9bb8cec77caf2ee745b4119485cb19ecb141dcb2f0dd72c3e1",
+      "initial_export_sha256": "9f3c1381943c7e9bb8cec77caf2ee745b4119485cb19ecb141dcb2f0dd72c3e1"
+    },
+    {
+      "source": "tests/test_voice_ui_probe.py",
+      "destination": "tests/test_voice_ui_probe.py",
+      "source_sha256": "573a57a981dc87202e1a0a6aba62993656e756947cf4166bdbb3d4ed8b54fc6d",
+      "initial_export_sha256": "573a57a981dc87202e1a0a6aba62993656e756947cf4166bdbb3d4ed8b54fc6d"
+    },
+    {
+      "source": "tests/test_vosk_preview.py",
+      "destination": "tests/test_vosk_preview.py",
+      "source_sha256": "e5f716a893207b843fe134ceb155ff1d7e1f12cc51ec879275caadfadb16ffad",
+      "initial_export_sha256": "e5f716a893207b843fe134ceb155ff1d7e1f12cc51ec879275caadfadb16ffad"
+    },
+    {
+      "source": "tests/test_vosk_runtime.py",
+      "destination": "tests/test_vosk_runtime.py",
+      "source_sha256": "16472a3576ff447c5aefca8c285c9933d725ff5113dfe9551f1c053839288bbd",
+      "initial_export_sha256": "16472a3576ff447c5aefca8c285c9933d725ff5113dfe9551f1c053839288bbd"
+    },
+    {
+      "source": "tests/test_wake_startup.py",
+      "destination": "tests/test_wake_startup.py",
+      "source_sha256": "9f324f281a5c2ebca01b6d24c437f6df836ad5d2a3955a7c6e84355cff5f9607",
+      "initial_export_sha256": "9f324f281a5c2ebca01b6d24c437f6df836ad5d2a3955a7c6e84355cff5f9607"
+    },
+    {
+      "source": "tests/test_word_reverse.py",
+      "destination": "tests/test_word_reverse.py",
+      "source_sha256": "3dbf811e93e7ebf0262a7f7e54cd4d2dc56e6cf673820f38a15aaeb9cc5d3196",
+      "initial_export_sha256": "3dbf811e93e7ebf0262a7f7e54cd4d2dc56e6cf673820f38a15aaeb9cc5d3196"
+    },
+    {
+      "source": "tests/web-camera.test.js",
+      "destination": "tests/web-camera.test.js",
+      "source_sha256": "a60c41f71eaf4bee0eab17581ea42059ff53249b08e7b266e60ba444de476447",
+      "initial_export_sha256": "a60c41f71eaf4bee0eab17581ea42059ff53249b08e7b266e60ba444de476447"
+    },
+    {
+      "source": "web/app.js",
+      "destination": "web/app.js",
+      "source_sha256": "9f0e296f9bcf7a5823b02f5721b712b43ce304e2a152b931c45792fc88dcaa33",
+      "initial_export_sha256": "9f0e296f9bcf7a5823b02f5721b712b43ce304e2a152b931c45792fc88dcaa33"
+    },
+    {
+      "source": "web/index.html",
+      "destination": "web/index.html",
+      "source_sha256": "b3f62e752598b160635d7934e113f07d28baa646bcf80b9e1db1a20cbb9db5cd",
+      "initial_export_sha256": "b3f62e752598b160635d7934e113f07d28baa646bcf80b9e1db1a20cbb9db5cd"
+    },
+    {
+      "source": "web/style.css",
+      "destination": "web/style.css",
+      "source_sha256": "f2ae13729ddd436a0ad6f6aa4db6acc63d5bc7db6b1a00360f7fe79893f3ffd0",
+      "initial_export_sha256": "f2ae13729ddd436a0ad6f6aa4db6acc63d5bc7db6b1a00360f7fe79893f3ffd0"
+    }
+  ],
+  "export_changes": [
+    "sanitize example device identifiers and host paths",
+    "backend TTS short segments",
+    "APE scanner support",
+    "first developer APK signing without preexisting reference",
+    "new standalone docs and tools",
+    "independent source-only packaging and chapter mapping",
+    "GPL license text and modification notices",
+    "conservative no-overwrite profile generator",
+    "neutral device examples; no personal log export"
+  ]
+}

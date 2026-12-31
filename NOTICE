@@ -1,0 +1,6 @@
+Android32 Local AI
+Copyright 2026 phone-assistant contributors.
+Application and original adaptation tools: Apache-2.0, except the separately licensed Termux API compatibility subtree (GPL-3.0).
+Derived from author-authorized phone-assistant and vivo Y51A adaptations.
+SDK-only build helper adapted from sunhighy-oss/animal-explorer (Apache-2.0).
+No models, third-party executable binaries, personal photos, recordings or music are redistributed.

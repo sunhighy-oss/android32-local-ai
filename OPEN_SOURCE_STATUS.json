@@ -1,0 +1,11 @@
+{
+  "owner": "sunhighy-oss",
+  "repository": "android32-local-ai",
+  "version": "v0.1.0",
+  "status": "local_source_ready_remote_pending",
+  "public_remote_created": false,
+  "reason": "GitHub DNS unavailable in current terminal",
+  "publish_command": "bash tools/publish_github.sh",
+  "episode_id": "Y51A-01",
+  "youtube_published": false
+}

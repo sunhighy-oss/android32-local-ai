@@ -1,0 +1,11 @@
+{
+  "episode_id": "Y51A-01",
+  "title": "2GB旧手机本地AI助手极限改造",
+  "youtube_url": null,
+  "github_owner": "sunhighy-oss",
+  "github_repository": "android32-local-ai",
+  "github_published": false,
+  "chapter_map": "docs/EPISODE.md",
+  "standard_64bit_project": "https://github.com/sunhighy-oss/phone-assistant",
+  "project_selection": "docs/PROJECT_SELECTION.md"
+}

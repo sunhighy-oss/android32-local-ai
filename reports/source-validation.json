@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-31",
+  "python_syntax_files": 125,
+  "new_profile_tests": 2,
+  "tts_response_tests": 3,
+  "hebrew_tests": 5,
+  "media_tests": 11,
+  "base_reader_java_tests": 1,
+  "total_tests_passed": 22,
+  "independent_apk_build": "passed_using_cached_host_toolchain_and_resources",
+  "clean_network_install_verified": false,
+  "exported_apk_installed_on_phone": false,
+  "github_published": false,
+  "network_blocker": "Host DNS resolution failed for api.github.com; no remote create/push performed",
+  "personal_device_reports_included": false,
+  "project_selection": "64bit runtime to standard project; ARMv7 legacy to this compatibility project",
+  "apk_sha256": "eba915a067cec7e3dd8fd0a15cb5683673977937fee2af502eed1acd60299fdf"
+}

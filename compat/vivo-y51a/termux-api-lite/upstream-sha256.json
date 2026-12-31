@@ -1,0 +1,7 @@
+{
+  "TextToSpeechAPI.java": "7b08737cec71910132c8c2ce6474291d1608ccaa3f9de688abf029840456fe61",
+  "MediaPlayerAPI.java": "60ff17e1f2e70e9bd6f94f69ee5913dc9c7f8e1cb7882e01ede96b0363d45f36",
+  "MicRecorderAPI.java": "b2b8240037269390514a9b9765ccc0d3adb37c1fcdd822bd503afe49aa864ffa",
+  "util/ResultReturner.java": "dc7b5fb4c94303f0f20f976d5f8bb136bf92496cd3d2cde4eab963f347ceebf9",
+  "util/TermuxApiLogger.java": "23d0256b7e162d0e78caddca34631c79fc831bc4bc940abda4c9dcca7ba390bb"
+}

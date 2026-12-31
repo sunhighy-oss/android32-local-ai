@@ -1,0 +1,41 @@
+{
+  "resources": [
+    {
+      "group": "vision",
+      "filename": "tensorflow-lite-2.4.0.aar",
+      "url": "https://repo.maven.apache.org/maven2/org/tensorflow/tensorflow-lite/2.4.0/tensorflow-lite-2.4.0.aar",
+      "sha256": "c413be419ee33eb9d8ada9564f086c2f858748f3e70cd024363f0756e3c42c2c"
+    },
+    {
+      "group": "vision",
+      "filename": "ssd-mobilenet.zip",
+      "url": "https://storage.googleapis.com/download.tensorflow.org/models/tflite/coco_ssd_mobilenet_v1_1.0_quant_2018_06_29.zip",
+      "sha256": "a809cd290b4d6a2e8a9d5dad076e0bd695b8091974e0eed1052b480b2f21b6dc"
+    },
+    {
+      "group": "llm",
+      "filename": "llama-b4514.tar.gz",
+      "url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/refs/tags/b4514",
+      "sha256": "c7739973083314cd1e9528f34f75bab493120c2f001f9f8f8f2d7bc32537ddb2"
+    },
+    {
+      "group": "llm",
+      "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "url": "https://modelscope.cn/models/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/master/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+    },
+    {
+      "group": "vosk",
+      "filename": "vosk-android-0.3.75.aar",
+      "url": "https://repo.maven.apache.org/maven2/com/alphacephei/vosk-android/0.3.75/vosk-android-0.3.75.aar",
+      "sha256": "ab2f8b91ac8051561aa325546b35fed9a68b36b8121bac5c6fb927525c4adfad"
+    },
+    {
+      "group": "vosk",
+      "filename": "vosk-model-small-cn-0.22.zip",
+      "url": "https://alphacephei.com/vosk/models/vosk-model-small-cn-0.22.zip",
+      "sha256": "3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba"
+    }
+  ],
+  "note": "Historical deployment pins; no binaries included. Review upstream licenses before downloading or redistribution."
+}

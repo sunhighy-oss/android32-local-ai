@@ -1,0 +1,22 @@
+Y51A local object identification
+
+Runtime: TensorFlow Lite 2.4.0, TensorFlow Authors, Apache License 2.0.
+The original LICENSE shipped in the official Maven AAR is included as
+TENSORFLOW_LICENSE.txt in this APK's vision-lite assets.
+Source: https://github.com/tensorflow/tensorflow/tree/v2.4.0/tensorflow/lite
+Artifact: https://repo.maven.apache.org/maven2/org/tensorflow/tensorflow-lite/2.4.0/tensorflow-lite-2.4.0.aar
+
+Model: TensorFlow Lite COCO SSD MobileNet V1 quantized, 2018-06-29.
+Official download:
+https://storage.googleapis.com/download.tensorflow.org/models/tflite/coco_ssd_mobilenet_v1_1.0_quant_2018_06_29.zip
+TensorFlow model code is distributed under Apache License 2.0.
+Model archive's labelmap.txt defines the 80 supported COCO object categories.
+This app includes original Chinese category names and brief descriptions;
+it does not redistribute training images or the test photos.
+
+All inference executes on device. No cloud image recognition service is used.
+Detection scores do not establish correctness. Objects outside these categories
+may be missed or mistaken for another supported class.
+
+Pinned SHA-256 resource checksums and APK provenance are recorded by
+compat/vivo-y51a/build-lite-vision-app.py in dist/vivo-y51a/vision-lite-resources.json.

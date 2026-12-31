@@ -1,0 +1,14 @@
+name: Source checks
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python tools/check_source.py
+      - run: python -m unittest discover -s tests -p test_android32_profile.py
+      - run: python -m unittest discover -s compat/vivo-y51a/tests -p test_tts_response.py
+      - run: python -m unittest discover -s compat/vivo-y51a/tests -p test_hebrew_translation.py
