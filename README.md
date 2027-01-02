@@ -1,5 +1,7 @@
 # Android32 Local AI｜32位旧手机本地AI助手
 
+[English README](README.en.md) · [English release notes](docs/RELEASE_NOTES.en.md) · [Contributing in English](CONTRIBUTING.en.md)
+
 **让一部约2GB内存、Android 5.1.1、ARMv7软件环境的旧手机，重新成为一个可以二次开发的离线助手。**
 
 从 vivo Y51A 的真实部署中提取，包含Python后台、Android前端、PCM/Vosk识别接口、音乐媒体库、OCR/阅读能力，以及轻量物品检测和旧版中文TTS适配源码。推理在本机运行，安装资源需要下载。
